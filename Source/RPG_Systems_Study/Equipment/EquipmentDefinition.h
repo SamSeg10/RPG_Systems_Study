@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "UObject/Object.h"
+#include "GameplayTagContainer.h"
 #include "EquipmentDefinition.generated.h"
 
 /**
@@ -23,4 +24,7 @@ public:
 	
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Equipment Effects")
 	TArray<TSubclassOf<UGameplayEffect>> EffectsToApply;
+	
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Equipment Slot", meta = (Categories = "Equipment.Slot"))
+	FGameplayTag SlotTag;
 };
